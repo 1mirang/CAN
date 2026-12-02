@@ -1,1 +1,0 @@
-32 Tx → MUX 1 → [3 span, 98 km] → DEMUX 1 → 32×(PIN→Bessel→3R→NRZ→Laser mới→MZM) → MUX 2 → [3 span, 102 km] → DEMUX 2 → 32×(PIN→Bessel→3R→BER Analyzer)
