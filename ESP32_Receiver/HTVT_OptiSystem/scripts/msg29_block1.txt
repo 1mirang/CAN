@@ -1,0 +1,3 @@
+32 Tx (CW+PRBS+NRZ+MZM) → MUX1 → 98 km → DEMUX1
+→ 32×(Optical Receiver → NRZ → MZM, kèm CW Laser ngoài) → MUX2 → 102 km → DEMUX2
+→ 32×(PIN → Bessel → 3R → BER Analyzer)

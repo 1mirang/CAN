@@ -1,0 +1,5 @@
+
+## Chỗ cần kiểm tra
+
+1. **Tên modulator**: trong ảnh thấy `MZ Modulator Analytical_6`, `_7`, `_8`, `_22`... nên mình dùng đúng dạng đó. Nhưng cái đầu tiên (kênh 1) có thể tên là `MZ Modulator Analytical` không có số đuôi, còn các cái sau bắt đầu từ `_1`. Nếu đúng vậy, 32 cái sẽ là: không số, `_1`, `_2`, ..., `_30`, `_31`. Khi đó dùng vòng lặp giống script của bạn bạn:
+
